@@ -1,10 +1,10 @@
-# telegram-voice-summary-ai-ru
+# telegram-voice-summary-ai-ru — ИИ-бот Телеграм для расшифровки голосовых и дайджестов (MIT)
 
-> **Modelseed Messengers AI Suite:** [Все 4 открытых MIT-шаблона и калькулятор экономии → modelseed.dev/messengers/](https://modelseed.dev/messengers/) · [Разбор архитектуры и цен 2026 (Блог) →](https://modelseed.dev/blog/whatsapp-telegram-ai-bot-v-rossii-2026/)
+> **Modelseed AI Agents & Messengers Suite:** [Все 4 открытых MIT-шаблона ИИ-агентов → modelseed.dev/messengers/](https://modelseed.dev/messengers/) · [Создание ИИ-агента и ИИ-бота в Telegram (Блог) →](https://modelseed.dev/blog/whatsapp-telegram-ai-bot-v-rossii-2026/) · [Получить и пополнить DeepSeek API ключ (СБП) →](https://modelseed.dev/docs/deepseek-api-key/)
 
-Лёгкий Python-бот на **aiogram 3** для русскоязычных личных и рабочих Telegram-чатов: расшифровывает **голосовые сообщения (`voice`)**, **видео-кружочки (`video_note`)** и аудиофайлы, превращая их в структурированную выжимку с задачами и сроками, а также собирает ежедневный **дайджест группового чата (`/digest`)**.
+Открытый **ИИ-бот Телеграм на Python (`aiogram 3`)** для русскоязычных личных и рабочих чатов: **расшифровка голосовых сообщений в Telegram (`voice`)**, видео-кружочков (`video_note`) и длинных созвонов в краткие тезисы и задачи, плюс ежедневный **дайджест группового чата (`/digest`)**.
 
-Работает через единый [AI API Gateway Modelseed](https://modelseed.dev/docs/ai-api-gateway/) (эндпоинт РФ `https://ruapi.modelseed.dev/v1` без VPN; для Казахстана и зарубежных VPS — `https://api.modelseed.dev/v1`).
+Работает через единый [агрегатор API нейросетей без VPN Modelseed](https://modelseed.dev/docs/ai-api-gateway/) (эндпоинт РФ `https://ruapi.modelseed.dev/v1` для **DeepSeek 4.1 API**, **Claude API** и **Gemini 4 в России** без VPN; для Казахстана и зарубежных VPS — `https://api.modelseed.dev/v1`).
 
 ---
 
