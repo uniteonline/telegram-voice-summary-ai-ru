@@ -1,0 +1,22 @@
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - bot_data:/app/data
+
+  # Optional self-hosted Whisper STT (start with: docker compose --profile local-stt up -d)
+  faster-whisper:
+    image: fedirz/faster-whisper-server:latest-cpu
+    profiles: ["local-stt"]
+    restart: unless-stopped
+    environment:
+      WHISPER__MODEL: Systran/faster-whisper-small
+      WHISPER__INFERENCE_DEVICE: cpu
+    ports:
+      - "8000:8000"
+
+volumes:
+  bot_data:
