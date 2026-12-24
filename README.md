@@ -1,5 +1,7 @@
 # telegram-voice-summary-ai-ru
 
+> **Modelseed Messengers AI Suite:** [Все 4 открытых MIT-шаблона и калькулятор экономии → modelseed.dev/messengers/](https://modelseed.dev/messengers/) · [Разбор архитектуры и цен 2026 (Блог) →](https://modelseed.dev/blog/whatsapp-telegram-ai-bot-v-rossii-2026/)
+
 Лёгкий Python-бот на **aiogram 3** для русскоязычных личных и рабочих Telegram-чатов: расшифровывает **голосовые сообщения (`voice`)**, **видео-кружочки (`video_note`)** и аудиофайлы, превращая их в структурированную выжимку с задачами и сроками, а также собирает ежедневный **дайджест группового чата (`/digest`)**.
 
 Работает через единый [AI API Gateway Modelseed](https://modelseed.dev/docs/ai-api-gateway/) (эндпоинт РФ `https://ruapi.modelseed.dev/v1` без VPN; для Казахстана и зарубежных VPS — `https://api.modelseed.dev/v1`).
