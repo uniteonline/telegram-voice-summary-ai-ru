@@ -1,5 +1,8 @@
 # telegram-voice-summary-ai-ru — ИИ-бот Телеграм для расшифровки голосовых и дайджестов (MIT)
 
+> 🎙️ **Новинка (MIT):** [`ru-open-skydive`](https://github.com/uniteonline/ru-open-skydive) — открытый русскоязычный голосовой ИИ-агент для Windows (аналог OpenAI Skydive, DeepSeek V4.1 + Claude 5.6, защита банков РФ и Госуслуг) · [Разбор и запуск за 60 сек →](https://modelseed.dev/blog/openai-skydive-analog-na-russkom-golosovoe-upravlenie-pk/?utm_source=github&utm_medium=sibling_repo&utm_campaign=ru-open-skydive)
+
+
 > **Modelseed AI Agents & Messengers Suite:** [Все 4 открытых MIT-шаблона ИИ-агентов → modelseed.dev/messengers/](https://modelseed.dev/messengers/) · [Создание ИИ-агента и ИИ-бота в Telegram (Блог) →](https://modelseed.dev/blog/whatsapp-telegram-ai-bot-v-rossii-2026/) · [Получить и пополнить DeepSeek API ключ (СБП) →](https://modelseed.dev/docs/deepseek-api-key/)
 
 Открытый **ИИ-бот Телеграм на Python (`aiogram 3`)** для русскоязычных личных и рабочих чатов: **расшифровка голосовых сообщений в Telegram (`voice`)**, видео-кружочков (`video_note`) и длинных созвонов в краткие тезисы и задачи, плюс ежедневный **дайджест группового чата (`/digest`)**.
